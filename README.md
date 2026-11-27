@@ -2,7 +2,7 @@
 
 I’m **Max Maniet**, a developer based in Leuven, Belgium. I build web applications in React and TypeScript and have spent years writing server-side Java. I like taking a project from the first idea to the point where people use it.
 
-[Portfolio](https://concisnetwork.com/portfolio/max-maniet/) · [LinkedIn](https://www.linkedin.com/in/max-maniet/) · [Email](mailto:max.maniet@live.be) · Open to remote work
+[Portfolio](https://concisnetwork.com/portfolio/max-maniet/) · [LinkedIn](https://www.linkedin.com/in/max-maniet/) · [max.maniet@live.be](mailto:max.maniet@live.be) · Open to remote work
 
 ## Featured project
 
