@@ -1,26 +1,31 @@
-# Max Maniet
+![Hi, I’m Max. I build web apps and design gameplay systems. React & TypeScript, Java, AI workflows.](assets/max-maniet.webp)
 
-I build web applications in React and TypeScript, and before that I spent years writing server-side Java.
+I’m **Max Maniet**, a developer based in Leuven, Belgium. I build web applications in React and TypeScript and have spent years writing server-side Java. I like taking a project from the first idea to the point where people use it.
 
-The project I keep coming back to is **Realms of Concis**, a custom RPG inside Minecraft that I have been building since 2020. Weapon system, armor system, crafting, all written from scratch instead of assembled from existing plugins. It is still in active development.
+[Portfolio](https://concisnetwork.com/portfolio/max-maniet/) · [LinkedIn](https://www.linkedin.com/in/max-maniet/) · [Email](mailto:max.maniet@live.be) · Open to remote work
 
-What I enjoy most is owning something from the first idea to the point where people are actually using it.
+## Featured project
 
-### What I work with
+[![Realms of Concis, a custom Minecraft RPG](assets/realms-of-concis.webp)](https://wiki.realmsofconcis.com/articles/welcome-to-the-wiki)
 
-[![My Skills](https://skillicons.dev/icons?i=java,ts,js,react,nextjs,nodejs,postgres,supabase,docker,git,html,css,tailwind,wordpress,cs,dotnet,python&perline=9)](https://skillicons.dev)
+I co-founded **Realms of Concis** and have been building it since 2020. I lead gameplay development and write the combat, equipment and crafting systems in Java. The game is in active development.
 
-*Also: React Native, Expo, LangGraph, CrewAI, Model Context Protocol*
+[Explore the development wiki](https://wiki.realmsofconcis.com/articles/welcome-to-the-wiki) · [Support us on Patreon](https://www.patreon.com/c/realmsofconcis)
 
-### Recently
+## Recent work
 
-- **IKONS FREELANCE** · built a financial planning tool for advisers in React and TypeScript, from analysis through to production. Also worked on their mobile app in React Native with Expo.
-- **ConcisNetwork** · ran my own company for eighteen months, delivering and supporting web apps for small businesses
-- **Oog voor Detail** · built a catalogue application in React, in daily use at a law firm since May 2026
+- **IKONS FREELANCE** · Built a financial planning tool for advisers in React and TypeScript, from analysis through production. Also worked on their mobile app with React Native and Expo Go.
+- **CONCISNETWORK** · Ran my own company for eighteen months, delivering and supporting web apps for small businesses.
+- **Oog voor Detail** · Built a React catalogue app that a law firm has used daily since May 2026.
 
-Most of my code lives in private repositories, so this profile is thinner than the work behind it. Happy to walk through any of it.
+Most of my code is in private repositories. I’m happy to walk through the work.
 
----
+## What I work with
 
-📍 Leuven, Belgium · open to remote
-🔗 [Portfolio](https://concisnetwork.com/portfolio/max-maniet) · ✉️ max.maniet@live.be
+<a href="https://github.com/tandpfun/skill-icons"><img src="assets/stack-tools.png" width="498" alt="Java, TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL, Supabase, Docker, Git, HTML, CSS, Tailwind CSS, WordPress, C#, .NET, Python"></a>
+
+### Minecraft development
+
+<p><img src="assets/stack-minecraft.png" width="498" alt="Paper API, Spigot API, CraftBukkit, resource packs, Crafty Controller"></p>
+
+**Also** · React Native, Expo, LangGraph, CrewAI, Model Context Protocol
